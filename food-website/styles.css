@@ -1,11 +1,12 @@
 body {
   background-color: rgb(63, 61, 61);
 }
-body header {
+#main-header {
   display: flex;
   justify-content: space-between;
   background-color: rgba(34, 32, 32, 0.877);
   height: 75px;
+  align-items: center;
 }
 body header ul {
   display: flex;
@@ -13,6 +14,8 @@ body header ul {
   justify-content: center;
   list-style: none;
   align-items: center;
+  margin: 0;
+  padding: 0;
 }
 body header li {
   margin: 0 50px 0 12px;
@@ -21,50 +24,53 @@ body header li {
   font-size: 20px;
   text-align: center;
 }
-body header h2 {
+#logo {
+  font-size: 34px;
+  font-weight: bold;
+}
+body header a {
   text-transform: uppercase;
   color: rgb(230, 147, 4);
   margin: 12px;
+  text-decoration: none;
+  justify-content: center;
 }
 main h1 {
   text-align: center;
   color: rgb(229, 199, 67);
   font-size: 50px;
 }
-main section ul {
-  display: flex;
-  margin-right: 75px;
-
-  flex-direction: row;
-  justify-content: space-between;
+#latest-products {
+  width: 80%;
+  margin: 50px auto;
 }
-main article {
+#latest-products ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+}
+.food-items {
   background-color: aliceblue;
-  text-align: center;
-  height: 120px;
+  border-radius: 7px;
+  overflow: hidden;
 }
-main article h2 {
+.food-items img {
+  height: 240px;
+  width: 100%;
+  object-fit: cover;
+}
+.fi-content {
+  padding: 16px;
   text-align: center;
-  font-size: 25px;
-  font-weight: bold;
+}
 
-  padding-top: 0px;
-}
 main a {
   background-color: rgb(234, 197, 12);
-  padding: 12px;
+  padding: 5px;
   border-radius: 7px;
   font-size: 20px;
   text-decoration: none;
   color: white;
-}
-
-main li {
-  display: flex;
-  flex-direction: column;
-}
-main img {
-  height: 500px;
-  width: 700px;
-  object-fit: cover;
 }

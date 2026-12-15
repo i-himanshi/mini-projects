@@ -5,8 +5,9 @@ body {
   display: flex;
   justify-content: space-between;
   background-color: rgba(34, 32, 32, 0.877);
-  height: 75px;
+  height: 5rem;
   align-items: center;
+  padding: 0 5%;
 }
 body header ul {
   display: flex;
@@ -25,7 +26,7 @@ body header li {
   text-align: center;
 }
 #logo {
-  font-size: 34px;
+  font-size: 1.5rem;
   font-weight: bold;
 }
 body header a {
@@ -38,16 +39,16 @@ body header a {
 main h1 {
   text-align: center;
   color: rgb(229, 199, 67);
-  font-size: 50px;
+  font-size: 3rem;
 }
 #latest-products {
   width: 80%;
-  margin: 50px auto;
+  margin: 2rem auto;
 }
 #latest-products ul {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 1rem;
   margin: 0;
   padding: 0;
 }
@@ -55,22 +56,36 @@ main h1 {
   background-color: aliceblue;
   border-radius: 7px;
   overflow: hidden;
+  list-style: none;
 }
 .food-items img {
-  height: 240px;
+  height: 15rem;
   width: 100%;
   object-fit: cover;
 }
 .fi-content {
-  padding: 16px;
+  padding: 1rem;
   text-align: center;
 }
 
 main a {
   background-color: rgb(234, 197, 12);
-  padding: 5px;
+  padding: 1.25rem;
   border-radius: 7px;
-  font-size: 20px;
+  font-size: 1rem;
   text-decoration: none;
   color: white;
+}
+@media (max-width: 48rem) {
+  main h1 {
+    font-size: 1.5rem;
+  }
+
+  #latest-products ul {
+    grid-template-columns: 100%;
+  }
+
+  #main-header nav {
+    display: none;
+  }
 }
